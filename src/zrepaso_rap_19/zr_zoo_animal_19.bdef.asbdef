@@ -1,0 +1,53 @@
+managed implementation in class ZBP_R_ZOO_ANIMAL_19 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_ZOO_ANIMAL_19 alias ZrZooAnimal19
+persistent table ZZOO_ANIMAL_19
+extensible
+draft table ZZOO_ANIMAL_19_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   AnimalID;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   AnimalID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZZOO_ANIMAL_19 corresponding extensible
+  {
+    AnimalID = ANIMAL_ID;
+    Nombre = NOMBRE;
+    Especie = ESPECIE;
+    Habitat = HABITAT;
+    PesoKg = PESO_KG;
+    FechaLlegada = FECHA_LLEGADA;
+    EnPeligroExtincion = EN_PELIGRO_EXTINCION;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

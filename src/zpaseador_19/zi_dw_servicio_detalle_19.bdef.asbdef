@@ -1,0 +1,75 @@
+//managed implementation in class zbp_dw_servicio_detalle_19 unique;
+//strict ( 2 );
+//
+//define behavior for ZI_DW_SERVICIO_DETALLE_19
+//persistent table zdw_servicio
+//lock master
+//authorization master ( instance )
+//{
+//  field ( readonly ) id_servicio;
+//
+//  create;
+//  update;
+//  delete;
+//
+//  mapping for zdw_servicio
+//  {
+//    id_servicio    = id_servicio;
+//    tipo_servicio  = tipo_servicio;
+//  }
+//}
+//managed implementation in class zbp_dw_servicio_detalle_19 unique;
+//strict ( 2 );
+//
+//define behavior for ZI_DW_SERVICIO_DETALLE_19
+//persistent table zdw_servicio
+//lock master
+//authorization master ( instance )
+//{
+//  field ( readonly ) id_servicio;
+//  field ( readonly ) nombre_paseador, nombre_perro, nombre_dueno,
+//                     telefono_dueno, id_dueno, valoracion;
+//  field ( mandatory ) id_paseador, id_perro, tipo_servicio, estado, precio_total;
+//
+//  create;
+//  update;
+//  delete;
+//
+//  mapping for zdw_servicio corresponding
+//  {
+//    id_servicio   = id_servicio;
+//    id_paseador   = id_paseador;
+//    id_perro      = id_perro;
+//    tipo_servicio = tipo_servicio;
+//    estado        = estado;
+//    precio_total  = precio_total;
+//  }
+//}
+
+managed implementation in class zbp_dw_servicio_detalle_19 unique;
+strict ( 2 );
+
+define behavior for ZI_DW_SERVICIO_DETALLE_19
+persistent table zdw_servicio
+lock master
+authorization master ( instance )
+{
+  field ( readonly ) id_servicio;
+  field ( readonly ) nombre_paseador, nombre_perro, nombre_dueno,
+                     telefono_dueno, id_dueno, valoracion;
+  field ( mandatory ) id_paseador, id_perro, tipo_servicio, estado, precio_total;
+
+  create;
+  update;
+  delete;
+
+  mapping for zdw_servicio corresponding
+  {
+    id_servicio   = id_servicio;
+    id_paseador   = id_paseador;
+    id_perro      = id_perro;
+    tipo_servicio = tipo_servicio;
+    estado        = estado;
+    precio_total  = precio_total;
+  }
+}

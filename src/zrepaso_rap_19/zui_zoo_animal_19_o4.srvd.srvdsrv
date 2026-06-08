@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Definición de servicio para ZC_ZOO_ANIMAL_19'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_ZOO_ANIMAL_19'
+  }
+}
+define service ZUI_ZOO_ANIMAL_19_O4 provider contracts odata_v4_ui {
+  expose ZC_ZOO_ANIMAL_19;
+}

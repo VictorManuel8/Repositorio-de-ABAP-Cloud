@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_ZOO_ANIMAL_19'
+@MappingRole: true
+define role ZR_ZOO_ANIMAL_19 {
+  grant select on ZR_ZOO_ANIMAL_19
+  where TRUE;
+}

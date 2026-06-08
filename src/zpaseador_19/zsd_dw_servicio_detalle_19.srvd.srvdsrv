@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition Servicios'
+define service ZSD_DW_SERVICIO_DETALLE_19 {
+  expose ZC_DW_SERVICIO_DETALLE_19 as Servicio;
+}

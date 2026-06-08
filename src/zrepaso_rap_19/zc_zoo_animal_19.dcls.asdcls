@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_ZOO_ANIMAL_19'
+@MappingRole: true
+define role ZC_ZOO_ANIMAL_19 {
+  grant select on ZC_ZOO_ANIMAL_19
+  where INHERITING CONDITIONS FROM ENTITY ZR_ZOO_ANIMAL_19 REPLACING { ROOT WITH _BaseEntity };
+}

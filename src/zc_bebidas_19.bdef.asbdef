@@ -1,0 +1,11 @@
+projection implementation in class ZBP_C_BEBIDAS_19 unique;
+strict ( 1 );
+extensible;
+
+define behavior for ZC_BEBIDAS_19 alias ZcBebidas19
+extensible
+{
+  use create;
+  use update;
+  use delete;
+}

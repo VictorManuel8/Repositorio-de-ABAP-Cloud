@@ -1,0 +1,4 @@
+@EndUserText.label: 'Definicion del servicio'
+define service ZUI_BEBIDAS_19 {
+  expose ZC_BEBIDAS_19 as Bebidas;
+}

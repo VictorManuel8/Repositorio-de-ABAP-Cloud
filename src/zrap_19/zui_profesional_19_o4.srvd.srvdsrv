@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Definición de servicio para ZC_PROFESIONAL_19'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_PROFESIONAL_19'
+  }
+}
+define service ZUI_PROFESIONAL_19_O4 provider contracts odata_v4_ui {
+  expose ZC_PROFESIONAL_19;
+}

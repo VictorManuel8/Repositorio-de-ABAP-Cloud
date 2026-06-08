@@ -1,0 +1,50 @@
+managed implementation in class ZBP_R_BEBIDAS_19 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_BEBIDAS_19 alias ZrBebidas14
+persistent table ZBEBIDAS_19
+extensible
+draft table ZBEBIDAS_19_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   Codigo;
+
+  field ( readonly )
+   CreatedBy,
+   LocalLastChangedAt,
+   LastChangedAt,
+   LastChangedBy;
+
+  field ( readonly : update )
+   Codigo;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZBEBIDAS_19 corresponding extensible
+  {
+    Codigo = CODIGO;
+    Nombre = NOMBRE;
+    Tipo = TIPO;
+    Origen = ORIGEN;
+    Graduacion = GRADUACION;
+    Precio = PRECIO;
+    CreatedBy = CREATED_BY;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+    LastChangedAt = LAST_CHANGED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+  }
+
+}

@@ -1,0 +1,9 @@
+@EndUserText.label: 'Access Control for Agency'
+@MappingRole: true
+define role Z0019_AGENCY {
+    grant
+        select
+            on Z0019_AGENCY
+                where
+                    true; 
+}

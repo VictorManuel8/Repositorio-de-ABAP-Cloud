@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_PROFESIONAL_19'
+@MappingRole: true
+define role ZC_PROFESIONAL_19 {
+  grant select on ZC_PROFESIONAL_19
+  where INHERITING CONDITIONS FROM ENTITY ZR_PROFESIONAL_19 REPLACING { ROOT WITH _BaseEntity };
+}

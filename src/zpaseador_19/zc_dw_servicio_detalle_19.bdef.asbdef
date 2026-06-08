@@ -1,0 +1,9 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_DW_SERVICIO_DETALLE_19
+{
+  use create;
+  use update;
+  use delete;
+}

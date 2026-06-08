@@ -1,0 +1,126 @@
+//@Metadata.layer: #CORE
+//
+//annotate view ZC_DW_SERVICIO_DETALLE_19 with
+//{
+//  @UI.facet: [{
+//    id: 'GeneralInfo',
+//    type: #COLLECTION,
+//    label: 'Información del Servicio',
+//    position: 10
+//  }]
+//
+//  @UI.selectionField: [{ position: 10 }]
+//  @UI.lineItem: [{ position: 10, label: 'ID Servicio' }]
+//  id_servicio;
+//
+//  @UI.lineItem: [{ position: 20, label: 'Paseador' }]
+//  @UI.selectionField: [{ position: 20 }]
+//  nombre_paseador;
+//
+//  @UI.lineItem: [{ position: 30, label: 'Perro' }]
+//  nombre_perro;
+//
+//  @UI.lineItem: [{ position: 40, label: 'Tipo Servicio' }]
+//  @UI.selectionField: [{ position: 30 }]
+//  tipo_servicio;
+//
+//  @UI.lineItem: [{ position: 50, label: 'Dueño' }]
+//  nombre_dueno;
+//
+//  @UI.lineItem: [{ position: 60, label: 'Valoración' }]
+//  valoracion;}
+//@Metadata.layer: #CORE
+//
+//annotate view ZC_DW_SERVICIO_DETALLE_19 with
+//{
+//  @UI.facet: [{
+//    id:              'GeneralInfo',
+//    type:            #FIELDGROUP_REFERENCE,
+//    targetQualifier: 'General',
+//    label:           'Datos del Servicio',
+//    position:        10
+//  }]
+//
+//  @UI.fieldGroup:     [{ qualifier: 'General', position: 10, label: 'ID Servicio' }]
+//  @UI.lineItem:       [{ position: 10, label: 'ID Servicio' }]
+//  @UI.selectionField: [{ position: 10 }]
+//  id_servicio;
+//
+//  @UI.fieldGroup:     [{ qualifier: 'General', position: 20, label: 'Paseador' }]
+//  @UI.lineItem:       [{ position: 20, label: 'Paseador' }]
+//  @UI.selectionField: [{ position: 20 }]
+//  nombre_paseador;
+//
+//  @UI.fieldGroup:     [{ qualifier: 'General', position: 30, label: 'Perro' }]
+//  @UI.lineItem:       [{ position: 30, label: 'Perro' }]
+//  nombre_perro;
+//
+//  @UI.fieldGroup:     [{ qualifier: 'General', position: 40, label: 'Tipo Servicio' }]
+//  @UI.lineItem:       [{ position: 40, label: 'Tipo Servicio' }]
+//  @UI.selectionField: [{ position: 30 }]
+//  tipo_servicio;
+//
+//  @UI.fieldGroup:     [{ qualifier: 'General', position: 50, label: 'Dueño' }]
+//  @UI.lineItem:       [{ position: 50, label: 'Dueño' }]
+//  nombre_dueno;
+//
+//  @UI.fieldGroup:     [{ qualifier: 'General', position: 60, label: 'Valoración' }]
+//  @UI.lineItem:       [{ position: 60, label: 'Valoración' }]
+//  valoracion;
+//}
+@Metadata.layer: #CORE
+
+annotate view ZC_DW_SERVICIO_DETALLE_19 with
+{
+  @UI.facet: [{
+    id:              'GeneralInfo',
+    type:            #FIELDGROUP_REFERENCE,
+    targetQualifier: 'General',
+    label:           'Datos del Servicio',
+    position:        10
+  }]
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 10, label: 'ID Servicio' }]
+  @UI.lineItem:       [{ position: 10, label: 'ID Servicio' }]
+  @UI.selectionField: [{ position: 10 }]
+  id_servicio;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 20, label: 'ID Paseador' }]
+  @UI.lineItem:       [{ position: 20, label: 'Paseador' }]
+  @UI.selectionField: [{ position: 20 }]
+  id_paseador;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 30, label: 'Nombre Paseador' }]
+  nombre_paseador;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 40, label: 'ID Perro' }]
+  id_perro;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 50, label: 'Nombre Perro' }]
+  @UI.lineItem:       [{ position: 30, label: 'Perro' }]
+  nombre_perro;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 60, label: 'Tipo Servicio' }]
+  @UI.lineItem:       [{ position: 40, label: 'Tipo Servicio' }]
+  @UI.selectionField: [{ position: 30 }]
+  tipo_servicio;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 70, label: 'Estado' }]
+  @UI.lineItem:       [{ position: 50, label: 'Estado' }]
+  estado;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 80, label: 'Precio Total' }]
+  @UI.lineItem:       [{ position: 60, label: 'Precio' }]
+  precio_total;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 90, label: 'Dueño' }]
+  @UI.lineItem:       [{ position: 70, label: 'Dueño' }]
+  nombre_dueno;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 100, label: 'Teléfono Dueño' }]
+  telefono_dueno;
+
+  @UI.fieldGroup:     [{ qualifier: 'General', position: 110, label: 'Valoración' }]
+  @UI.lineItem:       [{ position: 80, label: 'Valoración' }]
+  valoracion;
+}
